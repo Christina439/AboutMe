@@ -8,6 +8,7 @@
   --color-primary: #4f7a5b;
   --color-secondary: #6b8f71;
   --color-primary-hover: #2f5238;
+  --color-primary-dark: #24402c;
   --color-card-bg: #95b89b;
   --color-white: white;
   --color-skill-tag-bg: rgba(255, 255, 255, 0.2);
@@ -77,6 +78,11 @@ nav a {
 
 nav a:hover {
   color: var(--color-primary-hover);
+}
+
+/* Scroll Spy */
+nav a.active {
+  color: var(--color-primary-dark);
 }
 
 /* Main Container */

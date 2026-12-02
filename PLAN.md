@@ -1,0 +1,37 @@
+# PLAN: Mobile Hamburger Menu
+
+## Goal
+Replace the wrapping nav behavior with a proper hamburger toggle for small screens.
+
+## Steps
+
+1. **HTML** (`docs/index.html`)
+   1.1. Add a hidden checkbox input with id `nav-toggle` and a `<label>` styled as a hamburger (three `<span>` bars) before the `<nav>` element.
+   1.2. Keep the existing nav links (About, Skills, Hobbies, Contact) pointing to the same `#section` anchors.
+
+2. **CSS** (`docs/style.css`)
+   2.1. Hide the hamburger label by default (`display: none`).
+   2.2. Inside `@media (max-width: 768px)`, show the label as a hamburger and hide the default nav.
+   2.3. When the checkbox is checked (`#nav-toggle:checked ~ nav`), display the nav as a dropdown panel (column layout, full width, `var(--color-header-bg)` background, shadow, padding).
+   2.4. Style the hamburger bars (three spans → → →) with the existing green color variables.
+   2.5. Keep the desktop nav unchanged.
+
+3. **CSS Animation**
+   3.1. Add a slide-down animation for the dropdown panel: from `transform: translateY(-12px); opacity: 0` to `transform: translateY(0); opacity: 1`.
+   3.2. Use a smooth transition (~0.3s ease), triggered when the checkbox is checked.
+
+4. **JavaScript** (`docs/script.js`)
+   4.1. Listen to the `#nav-toggle` change event (label handles opening natively; JS handles closing).
+   4.2. Close the menu when a nav link is clicked.
+   4.3. Close on the `Escape` key press.
+   4.4. Close if the viewport grows past the mobile breakpoint.
+
+5. **Conventions**
+   5.1. Short comment above the new CSS section.
+   5.2. Colors only via existing CSS variables — no hard-coded colors.
+   5.3. 2-space indentation, block content indented to reflect hierarchy.
+   5.4. Kebab-case class names (e.g., `nav-toggle`, `nav-toggle-label`).
+   5.5. American English in visible text (e.g., "Open menu").
+
+6. **Open Questions**
+   6.1. Should the dropdown panel include content beyond the four nav links (e.g., social icons), or just the links? (Probably just the links for now.)

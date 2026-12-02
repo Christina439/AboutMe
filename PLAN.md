@@ -10,7 +10,7 @@ Replace the wrapping nav behavior with a proper hamburger toggle for small scree
    1.2. Keep the existing nav links (About, Skills, Hobbies, Contact) pointing to the same `#section` anchors.
 
 2. **CSS** (`docs/style.css`)
-   2.1. Hide the hamburger label by default (`display: none`).
+   2.1. Hide the hamburger label by default (`display: none`), and hide the checkbox input itself (`#nav-toggle { display: none; }`) so the native checkbox box with checkmark no longer renders; the label keeps the toggle functional.
    2.2. Inside `@media (max-width: 768px)`, show the label as a hamburger and hide the default nav.
    2.3. When the checkbox is checked (`#nav-toggle:checked ~ nav`), display the nav as a dropdown panel (column layout, full width, `var(--color-header-bg)` background, shadow, padding).
    2.4. Style the hamburger bars (three spans → → →) with the existing green color variables.
@@ -35,7 +35,7 @@ Replace the wrapping nav behavior with a proper hamburger toggle for small scree
 
 ## Status
 - **Step 1 (HTML): Completed** — the hidden checkbox `#nav-toggle` and the hamburger `<label>` were added before the `<nav>` in `docs/index.html`. The nav links were left unchanged and still point to the same section anchors.
-- **Step 2 (CSS): Completed** — hid the hamburger label by default (`display: none`), added mobile-breakpoint styles in `@media (max-width: 768px)` to show the label as a hamburger and hide the default nav, styled the bars with `--color-primary`, and set up the dropdown panel via `#nav-toggle:checked ~ nav` (column layout, full width, header background, shadow, padding). Desktop nav was left unchanged.
+- **Step 2 (CSS): Completed** — hid the hamburger label by default (`display: none`), hid the checkbox input via `#nav-toggle { display: none; }` so the native checkbox box with checkmark no longer renders, added mobile-breakpoint styles in `@media (max-width: 768px)` to show the label as a hamburger and hide the default nav, styled the bars with `--color-primary`, and set up the dropdown panel via `#nav-toggle:checked ~ nav` (column layout, full width, header background, shadow, padding). Desktop nav was left unchanged.
 - **Step 3 (CSS Animation): Completed** — added the `slideDown` keyframes (from `transform: translateY(-12px); opacity: 0` to `transform: translateY(0); opacity: 1`) and applied `animation: slideDown 0.3s ease` to the open-menu dropdown via `#nav-toggle:checked ~ nav`. Desktop nav was left unchanged.
 - **Step 4 (JavaScript): Completed** — added the `#nav-toggle` change listener, nav link click closing, Escape key closing, and resize-to-desktop closing. Opening remains handled natively via the label toggling the checkbox.
 - **Step 5 (Conventions): Completed** — new CSS section has a short comment (`/* Mobile Hamburger Menu */`), colors use CSS variables only, 2-space indentation applied, kebab-case class names used (`nav-toggle`, `nav-toggle-label`), and visible text is American English. All steps of the plan are now complete.

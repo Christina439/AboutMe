@@ -33,8 +33,7 @@ Replace the wrapping nav behavior with a proper hamburger toggle for small scree
    5.4. Kebab-case class names (e.g., `nav-toggle`, `nav-toggle-label`).
    5.5. American English in visible text (e.g., "Open menu").
 
-
-
 ## Status
 - **Step 1 (HTML): Completed** — the hidden checkbox `#nav-toggle` and the hamburger `<label>` were added before the `<nav>` in `docs/index.html`. The nav links were left unchanged and still point to the same section anchors.
-- Steps 2–5: Pending.
+- **Step 2 (CSS): Completed** — hid the hamburger label by default (`display: none`), added mobile-breakpoint styles in `@media (max-width: 768px)` to show the label as a hamburger and hide the default nav, styled the bars with `--color-primary`, and set up the dropdown panel via `#nav-toggle:checked ~ nav` (column layout, full width, header background, shadow, padding). Desktop nav was left unchanged.
+- Steps 3–5: Pending.

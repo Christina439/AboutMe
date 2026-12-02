@@ -86,6 +86,10 @@ nav a.active {
 }
 
 /* Mobile Hamburger Menu */
+#nav-toggle {
+  display: none;
+}
+
 .nav-toggle-label {
   display: none;
 }

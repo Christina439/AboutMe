@@ -221,6 +221,18 @@ footer {
   }
 }
 
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 /* Tablet */
 @media (max-width: 768px) {
   /* Show hamburger menu toggle */
@@ -259,6 +271,7 @@ footer {
     padding: 15px 20px 25px;
     box-shadow: 0 4px 15px var(--color-shadow-light);
     z-index: 99;
+    animation: slideDown 0.3s ease;
   }
 
   header h1 {

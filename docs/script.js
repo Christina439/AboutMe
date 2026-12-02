@@ -31,3 +31,34 @@ function handleScroll() {
 
 window.addEventListener('scroll', handleScroll, { passive: true });
 handleScroll();
+
+// Mobile Navigation Toggle
+// Closes the hamburger dropdown menu via nav link clicks, Escape, or resizing to desktop
+
+const navToggle = document.getElementById('nav-toggle');
+
+function closeNav() {
+  navToggle.checked = false;
+}
+
+navLinks.forEach((link) => {
+  link.addEventListener('click', closeNav);
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    closeNav();
+  }
+});
+
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 768) {
+    closeNav();
+  }
+});
+
+navToggle.addEventListener('change', (event) => {
+  if (!event.target.checked) {
+    closeNav();
+  }
+});

@@ -33,5 +33,4 @@ Replace the wrapping nav behavior with a proper hamburger toggle for small scree
    5.4. Kebab-case class names (e.g., `nav-toggle`, `nav-toggle-label`).
    5.5. American English in visible text (e.g., "Open menu").
 
-6. **Open Questions**
-   6.1. Should the dropdown panel include content beyond the four nav links (e.g., social icons), or just the links? (Probably just the links for now.)
+

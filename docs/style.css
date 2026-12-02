@@ -85,6 +85,11 @@ nav a.active {
   color: var(--color-primary-dark);
 }
 
+/* Mobile Hamburger Menu */
+.nav-toggle-label {
+  display: none;
+}
+
 /* Main Container */
 .container {
   width: 100%;
@@ -218,6 +223,44 @@ footer {
 
 /* Tablet */
 @media (max-width: 768px) {
+  /* Show hamburger menu toggle */
+  .nav-toggle-label {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    width: 40px;
+    height: 40px;
+    margin: 0 auto;
+    cursor: pointer;
+  }
+
+  .nav-toggle-label span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background: var(--color-primary);
+    border-radius: 2px;
+  }
+
+  /* Hide default nav and show dropdown when toggled */
+  nav {
+    display: none;
+  }
+
+  #nav-toggle:checked ~ nav {
+    display: flex;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--color-header-bg);
+    flex-direction: column;
+    padding: 15px 20px 25px;
+    box-shadow: 0 4px 15px var(--color-shadow-light);
+    z-index: 99;
+  }
+
   header h1 {
     font-size: 2.2rem;
   }

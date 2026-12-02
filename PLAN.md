@@ -37,4 +37,5 @@ Replace the wrapping nav behavior with a proper hamburger toggle for small scree
 - **Step 1 (HTML): Completed** — the hidden checkbox `#nav-toggle` and the hamburger `<label>` were added before the `<nav>` in `docs/index.html`. The nav links were left unchanged and still point to the same section anchors.
 - **Step 2 (CSS): Completed** — hid the hamburger label by default (`display: none`), added mobile-breakpoint styles in `@media (max-width: 768px)` to show the label as a hamburger and hide the default nav, styled the bars with `--color-primary`, and set up the dropdown panel via `#nav-toggle:checked ~ nav` (column layout, full width, header background, shadow, padding). Desktop nav was left unchanged.
 - **Step 3 (CSS Animation): Completed** — added the `slideDown` keyframes (from `transform: translateY(-12px); opacity: 0` to `transform: translateY(0); opacity: 1`) and applied `animation: slideDown 0.3s ease` to the open-menu dropdown via `#nav-toggle:checked ~ nav`. Desktop nav was left unchanged.
-- Steps 4–5: Pending.
+- **Step 4 (JavaScript): Completed** — added the `#nav-toggle` change listener, nav link click closing, Escape key closing, and resize-to-desktop closing. Opening remains handled natively via the label toggling the checkbox.
+- Step 5: Pending.

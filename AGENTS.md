@@ -10,9 +10,9 @@ I'm developing a personal about me site. The website should be modern, simple an
 
 ### File structure
 - keep html, css and javascript in separate files
-- html must be placed in index.html
-- css must be placed in style.css
-- javascript must be placed in script.js
+- html must be placed in docs/index.html
+- css must be placed in docs/style.css
+- javascript must be placed in docs/script.js
 
 ### Design
 - make the website responsive for desktop, tablet and mobile devices

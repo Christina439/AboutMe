@@ -5,7 +5,6 @@ This document desribes the AboutMe project and provides instructions for working
 ## Project
 I'm developing a personal about me site. The website should be modern, simple and userfriendly
 
-## State
 
 ## Do
 
@@ -18,16 +17,16 @@ I'm developing a personal about me site. The website should be modern, simple an
 ### Design
 - make the website responsive for desktop, tablet and mobile devices
 - maintain a consistent design and visual style across all pages
+- use the same nav block on every page
+
 
 ### Code
 - write a short meaningful comment above each CSS section 
-- use the same nav block on every page
 - use american english spelling in visible text
-- all colors as CSS variables in: root
-- use 2-space identation
-- add block content identation to reflect code hierarchy
-- class names in kebab-case(project-card)
+- all colors as CSS variables in :root
+- use 2-space indentation
+- class names in kebab-case
 
 ## Don't
 - no inline styles
-- do not hard code colors
+- do not hard code colors outside CSS variables
